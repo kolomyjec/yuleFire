@@ -1,0 +1,15 @@
+{
+  "name": "essential-elements-tools",
+  "version": "1.0.0",
+  "description": "Render stills and MP4 clips of the Essential Elements suite",
+  "scripts": {
+    "render": "node render.mjs"
+  },
+  "author": "Dr. Bill Kolomyjec",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "puppeteer-core": "^23.11.1"
+  },
+  "type": "module",
+  "private": true
+}
